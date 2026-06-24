@@ -1,0 +1,1 @@
+{"default":{"identifier":"default","description":"Capability par défaut — accès fenêtre principale","local":true,"windows":["main"],"permissions":["core:default","shell:allow-spawn","shell:allow-execute","fs:allow-read","fs:allow-write","fs:allow-app-read","fs:allow-home-read","fs:allow-home-write","dialog:allow-open"]}}
